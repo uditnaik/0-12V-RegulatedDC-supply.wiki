@@ -1,4 +1,4 @@
-= ((*Welcome to the 0-12V-Regulated DC-supply wiki!*))
+= Welcome to the 0-12V-Regulated DC-supply wiki!
 
 == Project Description:-
 A project to convert 230V AC Supply to 12 V Regulated DC Power Supply Using Transformer to Convert From 230 to 12 V AC Supply and then using rectifier, OPAMP, and power MOSFET.
@@ -16,9 +16,9 @@ LCD Interfacing using AVR. (Using library to interface LCD with AVR)
 Difficulty Level :- Medium
 
 == Mentors:-
-= Overlooking Mentor:- Rutvij Shah 
+1st Mentor:- Rutvij Shah 
 E-Mail:-rutvij14@gmail.com
-= Go-To-Mentor:- Bhavik Parmar 
+== 2nd:- Bhavik Parmar 
 E-Mail:-bhavikparmarmorbi@gmail.com
 
 
