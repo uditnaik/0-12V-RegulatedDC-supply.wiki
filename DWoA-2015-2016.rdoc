@@ -1,24 +1,24 @@
-Welcome to the 0-12V-Regulated DC-supply wiki!
+= ((*Welcome to the 0-12V-Regulated DC-supply wiki!*))
 
-Project Description:-
+== Project Description:-
 A project to convert 230V AC Supply to 12 V Regulated DC Power Supply Using Transformer to Convert From 230 to 12 V AC Supply and then using rectifier, OPAMP, and power MOSFET.
 
-DWoA 2015-2016 Project:-
+== DWoA 2015-2016 Project:-
 To keep A LCD Display showing Voltage and Current Flowing through the supply.
 
-Skills Required:-
+== Skills Required:-
 ADC Interfacing on AVR.
 Basic Knowledge of electronics(diode,transistor,etc.)
 LCD Interfacing using AVR. (Using library to interface LCD with AVR)
 
-P.S.:- Keep in mind the voltage and current limits of Micro controller and Supply!!
+((*P.S.:- Keep in mind the voltage and current limits of Micro controller and Supply!!*))
 
 Difficulty Level :- Medium
 
-Mentors:-
-Overlooking Mentor:- Rutvij Shah 
+== Mentors:-
+= Overlooking Mentor:- Rutvij Shah 
 E-Mail:-rutvij14@gmail.com
-Go-To-Mentor:- Bhavik Parmar 
+= Go-To-Mentor:- Bhavik Parmar 
 E-Mail:-bhavikparmarmorbi@gmail.com
 
 
