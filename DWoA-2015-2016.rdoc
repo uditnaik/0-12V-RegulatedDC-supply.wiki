@@ -16,9 +16,9 @@ LCD Interfacing using AVR. (Using library to interface LCD with AVR)
 Difficulty Level :- Medium
 
 == Mentors:-
-1st Mentor:- Rutvij Shah 
+=== 1st Mentor:- Rutvij Shah 
 E-Mail:-rutvij14@gmail.com
-== 2nd:- Bhavik Parmar 
+=== 2nd:- Bhavik Parmar 
 E-Mail:-bhavikparmarmorbi@gmail.com
 
 
